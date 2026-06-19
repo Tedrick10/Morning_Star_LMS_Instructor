@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "505428782324",
+    "project_id": "morningstarinstructor-33de1",
+    "storage_bucket": "morningstarinstructor-33de1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505428782324:android:1f186e8d7ba230918842a1",
+        "android_client_info": {
+          "package_name": "com.morningstarinstructor.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApjmNIPsvdHGUtlR1dAApgtJTxaxTgOIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
